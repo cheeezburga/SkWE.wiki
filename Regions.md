@@ -48,14 +48,79 @@ set {convex} to convex region at {locations::*}
 
 ## Properties
 
-
+So, now that you know how to get a region object, you may as well learn about the properties that each region has. These are just pieces of information that describe a region. None of them are complex enough to warrant having a dedicated section, but there are `volume`, `centre`, `walls`, and `faces`, which apply to all regions, and `vertices`, which is only applicable to convex polyhedral regions.
 
 ## Operations
 
-Now, as stated before, regions by themselves don't do anything, but they _do_ provide the area in which operations can happen.
+Now, as stated before, regions by themselves don't do anything, but they _do_ dictate the area in which operations can happen. There are a whole bunch of operations, most of which need more data than just the region to complete. With this in mind, examples will be provided under the description of each, which will all show the **most** data that can be included. Keep in mind that, for the most part, not all of the data needs to be provided. Check the patterns for a more in-depth look at how the syntax work, and what is optional.
 
-### 
+### Centre
 
+This, similar in a way to the `centre` property of a region, skips the middle man and sets the block in the centre of a region.
 
+```applescript
+create a block at the center of {region} with bedrock
+```
+
+### Faces
+
+This is another operation which has an expression counterpart. While the expressions simply returns the region that represents the faces of a given cuboid region, this operation just directly sets the blocks to a given pattern. Note that, like the expression, this will only work on cuboid regions.
+
+```applescript
+create the faces of {cuboid} made out of "5%%stone,1%%stone_bricks,1%%cobblestone"
+```
+
+### Flora
+
+This operation generates flora (i.e. grass, flowers, etc.) in a given region, where it can be naturally generated. It can be given a `density`, which defaults to 5.
+
+```applescript
+make flora within {region} with density 10
+```
+
+### Hollow
+
+This operation hollows out the objects in a given region. It can be provided with `thickness` and `pattern` values; the former is the number of blocks to be left behind in the 'border', and the latter is the pattern of blocks to leave behind where any block gets hollowed out.
+
+```applescript
+hollow out {region} with thickness 2 leaving behind glass block
+```
+
+### Move
+
+This is, pretty objectively, the most complex operation that there is, in terms of data that it can be provided. As you may have guessed from the name, it moves the blocks in a given region in a given direction. But it doesn't stop there... it can be provided a mask (so that only certain blocks get moved), an integer (the number of times to move the blocks, a pattern (to set the now-air blocks to), whether or not it should ignore air, whether or not it should copy entities, and finally whether or not it should copy biomes. This turns out to be, at its maximum, a pretty lengthy pattern.
+
+```applescript
+move blocks that match stone in {region} up 50 blocks and fill the area with glass block while ignoring air while copying entities while copying biomes
+```
+
+### Naturalize
+
+From a pretty convoluted operation to a shockingly simple one, this operation just sets the first three layers of blocks in a region to grass/dirt, and sets blocks below to stone.
+
+```applescript
+naturalize {region}
+```
+
+### Overlay
+
+This is also a fairly simple operation, which places a layer of blocks above the surface blocks in a region.
+
+```applescript
+overlay the top level of blocks in {region} with "5%%diamond_block,5%%emerald_block"
+``` 
+
+### Regenerate
+
+This operation regenerates a given region, as if untouched by players or the server. It can be provided a seed to use (this will just default to the seed of the world, obviously), as well as whether or not it should regenerate biomes while it's going.
+
+```applescript
+regenerate {region} with seed -76346913447246011 while regenerating biomes
+```
+
+> [!CAUTION]
+> There seems to be some sort of problem with this syntax... it works, but it takes ages and _can_ impact server performance. I wouldn't recommend using it yet, unless you're sure its safe to do so.
+
+## Other info
 
 For more information on regions in general, the [WorldEdit region docs](https://worldedit.enginehub.org/en/latest/usage/regions/) would be the best resource. Just note that there is some stuff which skript-worldedit doesn't support yet (e.g. WorldEdit CUI stuff, some of the operations, etc.).
