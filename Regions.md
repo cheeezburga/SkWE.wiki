@@ -1,3 +1,5 @@
+## What are they, and how do you use them?
+
 Regions are _very_ useful. They're essentially 3D shapes that most operations use to define where they work. They allow for much more flexibility than Skript's simple `blocks` expression, with complex shapes for maximum customization.
 
 They can be created by using their respective expression. So far, the implemented regions are `cuboid`, `cylinder`, `ellipsoid`, and `convex polyhedral`. These seem to be the most useful ones, and both WorldEdit and FAWE support them.
