@@ -1,4 +1,4 @@
-## What are they, and how do you use them?
+## What are they?
 
 Regions are _very_ useful. They're essentially 3D shapes that most operations use to define where they work. They allow for much more flexibility than Skript's simple `blocks` expression, with complex shapes for maximum customization.
 
