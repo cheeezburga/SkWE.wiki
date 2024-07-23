@@ -4,7 +4,7 @@
 > **skript-worldedit** can be downloaded on [SpigotMC](https://www.spigotmc.org/resources/skript-worldedit-addon.118034/), [SkUnity](https://forums.skunity.com/resources/skript-worldedit.1752/), and of course [here on GitHub](https://github.com/cheeezburga/SkWE/releases).
 
 ## Regions
-* [**Getting and using them**](Regions/What%20are%20they?) - Learn what a region is, and how to get and use one.
+* [**Getting and using them**](regions#what-are-they) - Learn what a region is, and how to get and use one.
 * [**Getting their properties**]() - Learn how to get and use the properties of a region.
 * [**Performing operations on them**]() - Learn about the operations that can be applied to regions.
 
