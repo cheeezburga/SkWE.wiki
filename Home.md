@@ -9,10 +9,10 @@
 * [**Performing operations on them**](Regions#operations) - Learn about the operations that can be applied to regions.
 
 ## Patterns
-* [**Getting and using them**]() - Learn what a pattern is, and how to get and use one.
+* [**Getting and using them**](Patterns#what-are-they) - Learn what a pattern is, and how to get and use one.
 
 ## Masks
-* [**Getting and using them**]() - Learn what a mask is, and how to get and use one.
+* [**Getting and using them**](Masks#what-are-they) - Learn what a mask is, and how to get and use one.
 
 ## Shapes
 * [**Creating them**]() - Learn how to create shapes in the world.
