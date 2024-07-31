@@ -17,6 +17,7 @@
 ## Schematics
 * [**Saving**](Schematics#saving-a-schematic) - Learn how to save a schematic.
 * [**Pasting**](Schematics#pasting-a-schematic) - Learn how to paste a schematic.
+* [**Other stuff**](Schematics#where-are-schematics-savedloaded-from) - Learn about some other schematic-related information.
 
 ## Shapes
 * [**Creating them**]() - Learn how to create shapes in the world.
