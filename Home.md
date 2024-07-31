@@ -14,11 +14,12 @@
 ## Masks
 * [**Getting and using them**](Masks#what-are-they) - Learn what a mask is, and how to get and use one.
 
+## Schematics
+* [**Saving**](Schematics#saving-a-schematic) - Learn how to save a schematic.
+* [**Pasting**](Schematics#pasting-a-schematic) - Learn how to paste a schematic.
+
 ## Shapes
 * [**Creating them**]() - Learn how to create shapes in the world.
-
-## Schematics
-* Coming soon...
 
 # Docs
 
