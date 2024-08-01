@@ -73,6 +73,7 @@ command /pasteschem <string>:
             paste entities: true
             paste biomes: true
             mask: mask from "stone,red_wool,blue_wool"
+            ignore air: true
 ```
 
 ## Where are schematics saved/loaded from?
