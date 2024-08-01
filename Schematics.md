@@ -29,8 +29,7 @@ With all this new information, let's have a look at an example of how the sectio
 command /saveschem <string>:
     trigger:
         set {_region} to {regions::%arg-1%}
-        save {_region} as a schematic:
-            name: arg-1
+        save {_region} as a schematic named arg-1:
             copy entities: true
             copy biomes: false
             mask: mask from "stone,red_wool,blue_wool"
