@@ -61,7 +61,6 @@ The section, once again, allows for further configuration before the schematic i
 - **paste entities**: whether or not copied entities should be pasted
 - **paste biomes**: whether or not copied biomes should be pasted
 - **mask**: a mask that will only let matching blocks be pasted
-- **set region to**: the variable that the region of the pasted schematic should be set to
 
 These options are treated the same as the save section options - they're all optional, and can be used whenever necessary.
 
@@ -74,7 +73,6 @@ command /pasteschem <string>:
             paste entities: true
             paste biomes: true
             mask: mask from "stone,red_wool,blue_wool"
-            set region to: {regionsFromPaste::%arg-1%}
 ```
 
 ## Where are schematics saved/loaded from?
