@@ -76,6 +76,12 @@ command /pasteschem <string>:
             ignore air: true
 ```
 
+## Deleting a schematic
+
+Deleting a schematic is very easy, and very intuitive. There's only an effect for this, which is `delete schematic %strings%`.
+
+You could probably guess how this works, but if the schematics exist, they get deleted! If not, **skript-worldedit** will tell you in the console that something unexpected happened (it probably couldn't find the file).
+
 ## Where are schematics saved/loaded from?
 
 **skript-worldedit** uses the same directory that WorldEdit and FAWE use to store their schematics. This allows you to access schematics that WorldEdit can (e.g. ones placed in the WorldEdit schematics folder), as well as allowing you to interact with schematics created by **skript-worldedit** via the WorldEdit commands.
