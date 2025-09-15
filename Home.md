@@ -1,7 +1,7 @@
 🚀 Welcome to the **skript-worldedit** wiki! Here, you'll find (hopefully) all the information about the syntax that this addon provides. If you find any bugs, issues, or discrepancies (possibly due to the shockingly small amount of testing) please report them on the GitHub. Happy scripting!
 
 > [!TIP]
-> **skript-worldedit** can be downloaded on [SpigotMC](https://www.spigotmc.org/resources/skript-worldedit-addon.118034/), [SkUnity](https://forums.skunity.com/resources/skript-worldedit.1752/), and of course [here on GitHub](https://github.com/cheeezburga/SkWE/releases).
+> **skript-worldedit** can be downloaded on [**Modrinth**](https://modrinth.com/plugin/skript-worldedit), [SkUnity](https://forums.skunity.com/resources/skript-worldedit.1752/), [SpigotMC](https://www.spigotmc.org/resources/skript-worldedit-addon.118034/), and of course [here on GitHub](https://github.com/cheeezburga/SkWE/releases).
 
 ## Regions
 * [**Getting and using them**](Regions#what-are-they) - Learn what a region is, and how to get and use one.
