@@ -15,7 +15,10 @@ In the first example, we used `stone` (the itemtype) as the pattern. To make thi
 
 In the second example, we used `"stone"` (the string) instead. This does the exact same thing as the first, but skips straight to the parsing. This approach is how you can provide WorldEdit patterns in their string form for maximum customizability (multiple blocks, multiple weights, multiple block datas).
 
-In the third example, we just used a pattern directly. These can be obtained via the pattern expression, and it just does all the verifying and parsing before Skript gets to the actual block setting.
+In the third example, we just used a pattern directly. These can be obtained via the pattern expression (e.g. `set {pattern} to pattern from "50%%stone,50%%oak_planks"`), and it just does all the verifying and parsing before Skript gets to the actual block setting.
+
+> [!TIP]
+> In Skript strings, `%` is used for expressions, so the percentages in a pattern need to be written as `%%`, e.g. `"50%%stone,50%%oak_planks"`.
 
 That should pretty much cover how patterns are handled in **skript-worldedit**. This wiki won't act as a guide on patterns in general, because the [WorldEdit pattern docs](https://worldedit.enginehub.org/en/latest/usage/general/patterns/) cover them in detail already; I really recommend giving their wiki a read if there's anything you're wondering about!
 
